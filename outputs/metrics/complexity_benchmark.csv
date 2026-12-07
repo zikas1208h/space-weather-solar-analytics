@@ -1,0 +1,5 @@
+stage,time_complexity,space_complexity,runtime_ms,notes,eng_peak_ram_mb
+Feature Engineering (Orbital + Lags + SW),O(N * F),O(N * F),75.79,Generated 39 predictors across 7740 rows,8.68
+Collinearity Filter (Pearson),O(N * F^2),O(F^2),17.72,Dropped 12 redundant features (|r|>0.90),8.68
+Mutual Information Ranking,O(F * N log N),O(N),555.08,Scored 27 post-filter features,8.68
+Permutation Importance (R=10),O(R * F * T_infer),O(N_val * F),2117.5,Selected 8 features on Validation,8.68

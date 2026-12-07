@@ -1,0 +1,18 @@
+{
+  "pure_sunlit_5m_n": 3587,
+  "kruskal_wallis_4_storm_tiers": {
+    "H_stat": 0.7043927425747825,
+    "p_value": 0.8721702484682421
+  },
+  "max_abs_spearman_rho_lag0": 0.038317856605389417,
+  "min_fdr_q_lag0": 0.9496075661755989,
+  "max_abs_spearman_rho_any_lag": 0.038891522357061434,
+  "min_fdr_q_any_lag": 0.9561507095691618,
+  "minimum_detectable_effect_80pct_power": {
+    "intense_vs_quiet_W": 0.0259,
+    "intense_vs_quiet_pct": 0.59,
+    "superstorm_vs_quiet_W": 0.0396,
+    "superstorm_vs_quiet_pct": 0.89
+  },
+  "conclusion_category": "No statistically or practically meaningful relationship"
+}
