@@ -1,1 +1,2 @@
-notebooks/*.html linguist-generated=true
+notebooks/*.html linguist-vendored
+*.html linguist-generated=true
